@@ -1,0 +1,21 @@
+{
+  "us-software-engineer": {
+    "keywords": "software engineer",
+    "location": "Seattle, Washington, United States",
+    "postedWithin": "pastWeek",
+    "maxResults": 10,
+    "includeDetails": true,
+    "includeCompanyDetails": false
+  },
+  "us-remote-data-analyst": {
+    "keywords": "data analyst",
+    "location": "United States",
+    "postedWithin": "pastWeek",
+    "maxResults": 10,
+    "includeDetails": true,
+    "includeCompanyDetails": false,
+    "workplaceTypes": [
+      "Remote"
+    ]
+  }
+}

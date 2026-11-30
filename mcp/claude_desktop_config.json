@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "linkedin-jobs-scraper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server@0.23.0",
+        "--tools",
+        "deepmine/linkedin-jobs-search",
+        "--no-telemetry-enabled"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

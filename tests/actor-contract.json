@@ -1,0 +1,244 @@
+{
+  "actor": "deepmine/linkedin-jobs-search",
+  "verifiedDate": "2026-11-30",
+  "input": {
+    "type": "object",
+    "properties": {
+      "keywords": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "postedWithin": {
+        "type": "string",
+        "enum": [
+          "pastHour",
+          "past24Hours",
+          "pastWeek",
+          "pastMonth",
+          "anyTime"
+        ]
+      },
+      "maxResults": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "includeDetails": {
+        "type": "boolean"
+      },
+      "includeCompanyDetails": {
+        "type": "boolean"
+      },
+      "searchUrls": {
+        "type": "array"
+      },
+      "sortBy": {
+        "type": "string",
+        "enum": [
+          "relevance",
+          "newest"
+        ]
+      },
+      "employmentTypes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Full-time",
+            "Part-time",
+            "Contract",
+            "Temporary",
+            "Internship",
+            "Volunteer",
+            "Other"
+          ]
+        }
+      },
+      "experienceLevels": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "Internship",
+            "Entry level",
+            "Associate",
+            "Mid-Senior level",
+            "Director",
+            "Executive",
+            "Not Applicable"
+          ]
+        }
+      },
+      "workplaceTypes": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "On-site",
+            "Hybrid",
+            "Remote"
+          ]
+        }
+      },
+      "industries": {
+        "type": "array"
+      },
+      "requireSalary": {
+        "type": "boolean"
+      },
+      "requireJobPoster": {
+        "type": "boolean"
+      },
+      "excludeStaffingAgencies": {
+        "type": "boolean"
+      },
+      "easyApply": {
+        "type": "boolean"
+      },
+      "under10Applicants": {
+        "type": "boolean"
+      },
+      "distance": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 100
+      },
+      "titleIncludes": {
+        "type": "array"
+      },
+      "titleExcludes": {
+        "type": "array"
+      },
+      "excludeCompanies": {
+        "type": "array"
+      },
+      "moreKeywords": {
+        "type": "array"
+      },
+      "moreLocations": {
+        "type": "array"
+      },
+      "companies": {
+        "type": "array"
+      },
+      "companyUrls": {
+        "type": "array"
+      },
+      "jobUrls": {
+        "type": "array"
+      },
+      "includeHtml": {
+        "type": "boolean"
+      },
+      "includeSimilarJobs": {
+        "type": "boolean"
+      },
+      "matchKeywords": {
+        "type": "array"
+      },
+      "skipJobIds": {
+        "type": "array"
+      },
+      "geoId": {
+        "type": "string"
+      },
+      "proxyConfiguration": {
+        "type": "object"
+      }
+    },
+    "required": [],
+    "additionalProperties": false
+  },
+  "sampleFields": {
+    "type": "object",
+    "required": [
+      "title",
+      "company",
+      "location",
+      "salary",
+      "salaryMin",
+      "salaryMax",
+      "salaryCurrency",
+      "employmentType",
+      "workplaceType",
+      "jobUrl"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "company": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "location": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "salary": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "salaryMin": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "salaryMax": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "salaryCurrency": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "employmentType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "workplaceType": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "jobUrl": {
+        "type": "string"
+      }
+    }
+  },
+  "events": {
+    "apify-default-dataset-item": {
+      "FREE": 0.00039,
+      "BRONZE": 0.00029,
+      "SILVER": 0.00025,
+      "GOLD": 0.00022,
+      "PLATINUM": 0.00022,
+      "DIAMOND": 0.00022
+    },
+    "job-details": {
+      "flat": 0.0002
+    },
+    "company-details": {
+      "flat": 0.00029
+    }
+  }
+}
