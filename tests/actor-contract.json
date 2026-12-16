@@ -1,6 +1,6 @@
 {
   "actor": "deepmine/linkedin-jobs-search",
-  "verifiedDate": "2026-11-30",
+  "verifiedDate": "2026-12-15",
   "input": {
     "type": "object",
     "properties": {
@@ -227,18 +227,10 @@
   },
   "events": {
     "apify-default-dataset-item": {
-      "FREE": 0.00039,
-      "BRONZE": 0.00029,
-      "SILVER": 0.00025,
-      "GOLD": 0.00022,
-      "PLATINUM": 0.00022,
-      "DIAMOND": 0.00022
-    },
-    "job-details": {
-      "flat": 0.0002
-    },
-    "company-details": {
-      "flat": 0.00029
+      "FREE": 0.00006,
+      "BRONZE": 0.000055,
+      "SILVER": 0.000052,
+      "GOLD": 0.000049
     }
   }
 }
