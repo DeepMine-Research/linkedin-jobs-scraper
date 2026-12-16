@@ -2,11 +2,26 @@
 
 Search public LinkedIn listings by keyword, location, and posting date through the hosted Actor. The Python, Node.js, curl, n8n, and MCP examples call [`deepmine/linkedin-jobs-search`](https://apify.com/deepmine/linkedin-jobs-search) on Apify.
 
-**GitHub topics:** `linkedin-jobs-scraper` `linkedin-scraper` `job-scraper` `recruiting-automation` `mcp-server` `n8n-workflow` `apify-actor` `hiring-intelligence`
+**GitHub topics:** `apify` `apify-actor` `web-scraping` `linkedin-jobs-scraper` `linkedin-scraper` `job-scraper` `jobs-api` `recruiting-automation` `hiring-intelligence` `mcp` `n8n`
+
+<!-- price-sync: actor=deepmine/linkedin-jobs-search -->
+> **All-in price, checked December 15, 2026:** [LinkedIn Jobs Scraper](https://apify.com/deepmine/linkedin-jobs-search) costs $0.06 on Free and $0.049 on Business per 1,000 jobs, job details and company details included, with no start fee.
+>
+> For comparison, `curious_coder/linkedin-jobs-scraper` lists $2.00 on Free and $1.00 on Business per 1,000 jobs, and `valig/linkedin-jobs-scraper` lists $0.40 and $0.28, each plus a start fee.
+>
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~linkedin-jobs-search/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"keywords":"software engineer","location":"Seattle, Washington, United States","postedWithin":"pastWeek","maxResults":10}'
+```
 
 ## How it works
 
-The example collects search cards for software engineering jobs near Seattle and turns job and company details off. Enable job details when you need pay ranges or descriptions. Apify bills those details separately when delivered.
+The example collects search cards for software engineering jobs near Seattle and turns job and company details off. Enable job details when you need pay ranges or descriptions. Job and company details are included in the per-job price.
 
 The three command line examples run the Actor and print its default dataset as a JSON array. Apify stores the results under your account, so you can inspect the dataset later or pass the JSON to another program.
 
