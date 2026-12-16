@@ -87,15 +87,13 @@ See the [Actor page](https://apify.com/deepmine/linkedin-jobs-search) for more f
 
 ## Pricing
 
-USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/linkedin-jobs-search/pricing) on November 30, 2026 (UTC). The table uses the API's tier names. Your Apify account tier determines the rate.
+USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/linkedin-jobs-search/pricing) on December 15, 2026 (UTC). The table uses the API's tier names. Your Apify account tier determines the rate.
 
 | Event | FREE | BRONZE | SILVER | GOLD |
 | --- | ---: | ---: | ---: | ---: |
-| Base (jobs) | $0.39 | $0.29 | $0.25 | $0.22 |
-| Job details (additional) | $0.20 | $0.20 | $0.20 | $0.20 |
-| Company details (additional) | $0.29 | $0.29 | $0.29 | $0.29 |
+| Base (jobs) | $0.06 | $0.055 | $0.052 | $0.049 |
 
-Both detail events are optional. The quick start disables them. If you omit `includeDetails`, it defaults to `true`. See the Store page for current rates.
+The per-job price includes job details and company details. There are no add-on charges and no start fee. If you omit `includeDetails`, it defaults to `true`. See the Store page for current rates.
 
 ## Benchmark
 
@@ -121,15 +119,15 @@ Set `postedWithin` to `past24Hours` or `pastWeek`. Use `keywords` and `location`
 
 ### Can I get salary ranges and descriptions?
 
-Enable `includeDetails`. The salary fields can be null when listings omit pay. Job details have a separate charge.
+Enable `includeDetails`. The salary fields can be null when listings omit pay. Job details are included in the per-job price.
 
 ### How much do 50,000 listings cost?
 
-Base job events cost $14.50 on BRONZE or $11.00 on GOLD. If all 50,000 include job details, add $10.00. If all also include company details, add another $14.50.
+50,000 jobs cost $2.75 on BRONZE or $2.45 on GOLD. Job details and company details are included at no extra charge.
 
 ### What is the difference between job and company details?
 
-`includeDetails` opens job pages. `includeCompanyDetails` requests company information such as industry and website. Each has its own event rate.
+`includeDetails` opens job pages. `includeCompanyDetails` requests company information such as industry and website. Both are included in the per-job price.
 
 ## Local checks
 
